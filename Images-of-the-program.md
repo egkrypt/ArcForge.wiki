@@ -25,3 +25,6 @@
 ## ArcForge Changelogs
 
 <img src="https://github.com/user-attachments/assets/ad426327-1177-4d66-a981-301ec6b68c3b" width="900" alt="ArcForge Changelogs" />
+
+## ArcForge Settings
+<img src="https://github.com/user-attachments/assets/3c6f82be-9ed4-4994-983f-d435b8f2e821" width="900" alt="ArcForge Settings" />
