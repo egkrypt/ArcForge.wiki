@@ -4,7 +4,7 @@ In short: The easiest way to train you ArcForge AI is to import [Beat Saver's](b
 1. **Get A BPLIST**. Head over to [Beat Saver](beatsaver.com) and find [playlists](https://beatsaver.com/playlists) containing levels you want your AI to learn from.
 2. **Import it into ArcForge**. Go to training page in ArcForge, scroll down a bit till you find "Train from a BeatSaver playlist." and put the file there.
 
-<img width="1854" height="956" alt="25ca44a7-c230-4430-8bc8-3f65ca9a1ea1" src="https://github.com/user-attachments/assets/d5409c74-dfb9-4988-8710-62216b2592e9" />
+<img src="https://github.com/user-attachments/assets/d5409c74-dfb9-4988-8710-62216b2592e9" width="900" alt="ArcForge Bplist" />
 
 3. That's literally it. It will automatically download, extract, read files and learn from the levels. it will not just learn patterns, it will even learn Level Lightning, Patterns, etc. etc.
 
