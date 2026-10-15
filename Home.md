@@ -40,4 +40,4 @@ Whether you want to generate your first map, train the AI on your own dataset, f
 
 Have questions, ideas, or want to contribute? Contact me on Discord: **`g9es`**.
 
-[**[Back to the ArcForge repository →](https://github.com/egkrypt/ArcForge)**](https://github.com/egkrypt/ArcForge)
+[Back to the ArcForge repository →](https://github.com/egkrypt/ArcForge)**](https://github.com/egkrypt/ArcForge)
