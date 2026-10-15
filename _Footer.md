@@ -1,1 +1,1 @@
-Get it now!
+[Get it now!](https://github.com/egkrypt/ArcForge/releases)
