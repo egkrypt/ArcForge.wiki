@@ -1,5 +1,5 @@
 ArcForge Dashboard
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d88b8e19-e498-4567-8e68-b3a4982d8848" />
+<img width="1280" height="780" alt="image" src="https://github.com/user-attachments/assets/d88b8e19-e498-4567-8e68-b3a4982d8848" />
 
 Your private levels in ArcForge.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ce54feb1-0b78-4cb9-b503-dc9430e1d673" />
