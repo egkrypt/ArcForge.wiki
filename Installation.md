@@ -4,13 +4,16 @@ Installing the program has 2 steps: installation and setup:
 
 To download the new version head over to [Releases](https://github.com/egkrypt/ArcForge/releases).
 After that, extract the zip file into the folder you want at the location you want by clicking this button.
+
 <img width="747" height="199" alt="step1" src="https://github.com/user-attachments/assets/c205d817-af26-4ac5-a055-d28d55e41104" />
+
 Then, go inside the folder by double clicking it.
 
 ## Setting Up
 
 To setup the program and get python, python libraries, and everything else ready.
 You can either open the Setup ArcForge.ps1 or run this command in powershell
+
 `param([switch]$Recognition,[switch]$Cuda,[switch]$Inferno,[switch]$BuildFrontend)
 $ErrorActionPreference = 'Stop'
 $arcRoot = $PSScriptRoot
@@ -47,11 +50,16 @@ if ($BuildFrontend) {
 }
 Write-Host 'ArcForge is ready. Launch ArcForge.cmd opens the local app. Install optional recognition weights inside ArcAudio when needed.'
 `
+
+
 then to run it in commands also
+
 `@echo off
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0Launch ArcForge.ps1"
 if errorlevel 1 pause
 `
+
+
 the ArcForge.ps1 file is
 `$ErrorActionPreference = 'Stop'
 $arcRoot = $PSScriptRoot
@@ -81,9 +89,10 @@ if (-not $arcReady) {
 Start-Process $arcUrl
 `
 
-After that you can just run the Launch ArcForge.cmd, it will launch the python and html apps then open them in a new web page.
 
-If you don't want to run commands you can just click these 2 files
+
+After that you can just run the Launch ArcForge.cmd, it will launch the python and html apps then open them in a new web page.
+If you don't want to run commands you can just click these 2 files.
 
 <img width="614" height="719" alt="image_2026-10-15_191214111" src="https://github.com/user-attachments/assets/15591c00-c9f8-4bf8-89fb-361ee19959ce" />
 
