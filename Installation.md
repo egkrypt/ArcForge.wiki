@@ -89,10 +89,9 @@ if (-not $arcReady) {
 Start-Process $arcUrl
 `
 
+It will launch the python and html apps then open them in a new web page.
 
-
-After that you can just run the Launch ArcForge.cmd, it will launch the python and html apps then open them in a new web page.
-If you don't want to run commands you can just click these 2 files.
+If you don't want to run commands you can just click these 2 files, and it would do the same thing install dependencies then launch it and open it in web.
 
 <img width="614" height="719" alt="image_2026-10-15_191214111" src="https://github.com/user-attachments/assets/15591c00-c9f8-4bf8-89fb-361ee19959ce" />
 
